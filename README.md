@@ -1,8 +1,8 @@
-# Uncertainty-Aware Neural Networks: Activations and MC Dropout
+# Deep Learning Groundwork: Activations and MC Dropout
 
-Rishi Maroju · Research Assistant, UNC Charlotte (Fall 2026)
+Rishi Maroju · Research Assistant, Explainable AI, UNC Charlotte (Fall 2026)
 
-The broader research project uses deep Gaussian processes and Monte Carlo (MC) dropout to model brain activity and to say how confident each prediction is, not just what the prediction is. This repository holds my hands-on groundwork for that project: small Keras networks trained on a **simulated** dataset, built step by step to understand how activation functions shape a network's internal representation and how MC dropout turns a regular network into one that reports uncertainty.
+My research uses scalar-on-function regression to classify whether a brain shows Alzheimer's disease from brain activity patterns, with a focus on models whose predictions can be explained. This repository holds separate groundwork I built while learning the deep learning methods around that work: small Keras networks trained on a **simulated** dataset, used to understand how activation functions shape a network's internal representation and how MC dropout turns a regular network into one that reports uncertainty.
 
 No brain data is used or included here. Every script generates its own data, so anyone can rerun it.
 
@@ -56,7 +56,7 @@ Each script writes its figures and CSV files to the folder it is run from. `outp
 
 - **Activation choice matters even on a small network.** With only 2 to 16 nodes per layer, ReLU outputs stuck at zero remove a large share of the network's capacity. GELU never outputs a hard zero for negative inputs and fit the curved parts of the target far better.
 - **MC dropout gives uncertainty almost for free,** but the raw intervals need calibrating before they mean what they say. Fitting the scale on validation data and checking on test data kept the check honest.
-- **Next step for the research:** compare these dropout-based intervals with deep Gaussian process intervals (including Vecchia-approximated deep GPs) on the real functional brain-activity data.
+- **How this connects to the research:** the research itself uses scalar-on-function regression on real brain-activity data. These experiments were for learning the deep learning and uncertainty methods discussed alongside it.
 
 ## References
 
