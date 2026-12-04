@@ -1,0 +1,18 @@
+Train 3000 / Validation 1000 / Test 1000
+Deterministic (dropout off) Test MSE: 0.5126
+MC-mean (T=500) Test MSE:              0.3898
+
+Validation residual variance:   0.3517
+Validation mean dropout var:    1.0701
+Calibrated multiplier s (validation, 95%): 1.126   (vs. nominal z = 1.96)
+
+Nominal coverage:                              95%
+A) Raw dropout interval,   actual test coverage: 99.7%   mean width 3.635
+B) Calibrated interval,    actual test coverage: 94.1%   mean width 2.089
+Spearman corr(dropout std, |error|) on test: 0.420
+Saved: mc_dropout_predictions.csv
+Saved: mc_dropout_intervals.png
+Saved: mc_dropout_predictive_distributions.png
+
+Done.
+exit 0
